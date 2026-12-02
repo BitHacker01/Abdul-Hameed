@@ -2,8 +2,7 @@
 ## Procedure
 1. `nmap -Sv -p- <ip>`
   open port (22,80,2222)
-  enum the 80
-2. `ffuf http://<ip>/FUZZ -w usr/share/wordlist/seclists/web-content/raft-*.txt
+2. enum the 80 :  `ffuf http://<ip>/FUZZ -w usr/share/wordlist/seclists/web-content/raft-*.txt`
   found : simple 
 3. open firefox : `http://<ip>/simple`
   found vulnerable version : `cms version 2.0.8`
